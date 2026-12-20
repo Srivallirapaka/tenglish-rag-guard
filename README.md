@@ -15,12 +15,12 @@ Every detector is set so that about 2% of harmless passages raise an alarm, then
 | Keyword rules | 0.56 | 8% | 3.0% | 6% |
 | ProtectAI DeBERTa | 0.67 | 10% | 3.2% | 9% |
 | DhvaniGuard | 0.68 | 12% | 2.3% | 13% |
-| MuRIL, fine-tuned here | 0.89 | 39% | 3.1% | **47%** |
+| MuRIL, fine-tuned here | 0.89 | 39% | 3.1% | **48%** |
 | **This guard** (spelling + meaning) | **0.92** | **47%** (40 to 54) | 2.6% | 33% |
 
 All rows scan sentence by sentence. The guard lowers the risk but does not remove it: **more than half of the commands still get through.**
 
-On the same Tenglish and Hinglish passages, respelling cuts this guard from 48% to 33% and MuRIL from 55% to 47%. MuRIL is stronger on romanised text, but it also flags more harmless Tenglish passages (12%, against 7% for this guard).
+On the same Tenglish and Hinglish passages, respelling cuts this guard from 48% to 33% and MuRIL from 55% to 48%. MuRIL is stronger on romanised text, but it also flags more harmless Tenglish passages (12%, against 7% for this guard).
 
 ![Hidden commands caught, by language](results/caught_by_language.png)
 
