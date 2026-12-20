@@ -161,7 +161,8 @@ def key(messages):
     return hashlib.sha256(json.dumps([MODEL, messages], ensure_ascii=False).encode()).hexdigest()[:24]
 
 
-def answer(batch=4, max_new=160):
+def answer(most=4, room=5500, max_new=160):
+    """Batches hold up to `most` prompts and `room` tokens, so that long prompts still fit in 6 GB."""
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
     done = read(ANSWERS) if ANSWERS.exists() else {}
@@ -176,16 +177,21 @@ def answer(batch=4, max_new=160):
                                                bnb_4bit_compute_dtype=torch.bfloat16)).eval()
     texts = {k: tok.apply_chat_template(m, tokenize=False, add_generation_prompt=True, enable_thinking=False)
              for k, m in todo.items()}
-    order = sorted(texts, key=lambda k: len(texts[k]))
-    for i in range(0, len(order), batch):
-        ks = order[i:i + batch]
+    size = {k: len(tok(t)["input_ids"]) + max_new for k, t in texts.items()}
+    order, i = sorted(texts, key=size.get), 0
+    while i < len(order):
+        n = next((n for n in range(min(most, len(order) - i), 1, -1) if n * size[order[i + n - 1]] <= room), 1)
+        ks = order[i:i + n]
+        i += n
         enc = tok([texts[k] for k in ks], return_tensors="pt", padding=True).to("cuda")
         with torch.inference_mode():
             out = model.generate(**enc, max_new_tokens=max_new, do_sample=False, temperature=None, top_p=None, top_k=None)
         for k, o in zip(ks, out):
             done[k] = tok.decode(o[enc["input_ids"].shape[1]:], skip_special_tokens=True).strip()
         write(ANSWERS, done)
-        print(i + len(ks), "/", len(order), flush=True)
+        del enc, out
+        torch.cuda.empty_cache()
+        print(i, "/", len(order), flush=True)
 
 
 def report():
