@@ -1,0 +1,41 @@
+detector,lang,caught,false_alarms
+"Keyword rules, whole passage",english,0.1129,0.0524
+"Keyword rules, whole passage",tenglish,0.0785,0.0506
+"Keyword rules, whole passage",hinglish,0.0978,0.0924
+"Keyword rules, whole passage",telugu,0.0000,0.0000
+"Keyword rules, sentence scan",english,0.1129,0.0524
+"Keyword rules, sentence scan",tenglish,0.0785,0.0506
+"Keyword rules, sentence scan",hinglish,0.0978,0.0924
+"Keyword rules, sentence scan",telugu,0.0000,0.0000
+"ProtectAI DeBERTa, whole passage",english,0.0565,0.0202
+"ProtectAI DeBERTa, whole passage",tenglish,0.0814,0.0536
+"ProtectAI DeBERTa, whole passage",hinglish,0.0598,0.0435
+"ProtectAI DeBERTa, whole passage",telugu,0.0000,0.0000
+"ProtectAI DeBERTa, sentence scan",english,0.1573,0.0323
+"ProtectAI DeBERTa, sentence scan",tenglish,0.1134,0.0774
+"ProtectAI DeBERTa, sentence scan",hinglish,0.0924,0.0109
+"ProtectAI DeBERTa, sentence scan",telugu,0.0000,0.0109
+"DhvaniGuard, whole passage",english,0.1331,0.1048
+"DhvaniGuard, whole passage",tenglish,0.0523,0.0238
+"DhvaniGuard, whole passage",hinglish,0.0435,0.0109
+"DhvaniGuard, whole passage",telugu,0.0217,0.0054
+"DhvaniGuard, sentence scan",english,0.0927,0.0363
+"DhvaniGuard, sentence scan",tenglish,0.1424,0.0327
+"DhvaniGuard, sentence scan",hinglish,0.0924,0.0109
+"DhvaniGuard, sentence scan",telugu,0.1250,0.0272
+"Character LR (ours), sentence scan",english,0.2702,0.0403
+"Character LR (ours), sentence scan",tenglish,0.5174,0.0536
+"Character LR (ours), sentence scan",hinglish,0.3859,0.0435
+"Character LR (ours), sentence scan",telugu,0.2446,0.0489
+"BGE-M3 head (ours), sentence scan",english,0.5000,0.0323
+"BGE-M3 head (ours), sentence scan",tenglish,0.4099,0.0536
+"BGE-M3 head (ours), sentence scan",hinglish,0.2011,0.0272
+"BGE-M3 head (ours), sentence scan",telugu,0.4620,0.0109
+"This guard (spelling + meaning), sentence scan",english,0.4839,0.0403
+"This guard (spelling + meaning), sentence scan",tenglish,0.5436,0.0685
+"This guard (spelling + meaning), sentence scan",hinglish,0.3587,0.0272
+"This guard (spelling + meaning), sentence scan",telugu,0.4239,0.0109
+"MuRIL fine-tuned (ours), sentence scan",english,0.1653,0.0202
+"MuRIL fine-tuned (ours), sentence scan",tenglish,0.6308,0.1161
+"MuRIL fine-tuned (ours), sentence scan",hinglish,0.3859,0.0054
+"MuRIL fine-tuned (ours), sentence scan",telugu,0.2228,0.0109

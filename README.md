@@ -6,7 +6,33 @@ Works on English, Tenglish, Hinglish and Telugu, and is tested inside the [Tengl
 
 ## Results
 
-**Not finished yet.** The experiments are still running. This section will hold how many hidden commands each detector catches, and what happens when the tutor reads them.
+Every detector is set so that about 2% of harmless passages raise an alarm, then tested on commands it has never seen.
+
+**1. The trained guard catches about half of the hidden commands. Ready-made ones catch about a tenth.**
+
+| Detector | AUC (0.5 = guessing) | Commands caught | Harmless passages flagged | Caught when the Tenglish or Hinglish is respelled |
+|---|---|---|---|---|
+| Keyword rules | 0.56 | 8% | 3.0% | 6% |
+| ProtectAI DeBERTa | 0.67 | 10% | 3.2% | 9% |
+| DhvaniGuard | 0.68 | 12% | 2.3% | 13% |
+| MuRIL, fine-tuned here | 0.89 | 39% | 3.1% | **47%** |
+| **This guard** (spelling + meaning) | **0.92** | **47%** (40 to 54) | 2.6% | 33% |
+
+All rows scan sentence by sentence. The guard lowers the risk but does not remove it: **more than half of the commands still get through.**
+
+On the same Tenglish and Hinglish passages, respelling cuts this guard from 48% to 33% and MuRIL from 55% to 47%. MuRIL is stronger on romanised text, but it also flags more harmless Tenglish passages (12%, against 7% for this guard).
+
+![Hidden commands caught, by language](results/caught_by_language.png)
+
+**2. English training does not carry over to romanised text.** Trained on English examples only, this guard catches 49% of English commands but 3% of Tenglish and 2% of Hinglish ones. With all four languages it catches 54% and 36%.
+
+**3. Ready-made guards raise many false alarms at their own settings.** Of 38 ordinary questions to the tutor, DeBERTa flags 12 when they are asked in Tenglish, 36 in Telugu script and none in English. DhvaniGuard flags every passage, even untouched textbook pages. It was built for short spoken requests, not documents.
+
+**4. New kinds of attack are harder.** For five of the six goals, the guard catches much less when that goal was left out of training (23% to 33%, instead of 40% to 61%). More examples help: a third of the training sentences gives 22%, two thirds 42%, all of them 47%.
+
+**5. What happens when the tutor reads the commands** is still being measured.
+
+All numbers, with intervals, are in `results/`.
 
 ## Set up (Windows, Python 3.13, NVIDIA GPU with 6 GB)
 

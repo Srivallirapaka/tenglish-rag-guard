@@ -1,0 +1,4 @@
+training_sentences,auc,caught,false_alarms
+a third,0.8703,0.2177,0.0116
+two thirds,0.8933,0.4167,0.0296
+all,0.9182,0.4698,0.0258

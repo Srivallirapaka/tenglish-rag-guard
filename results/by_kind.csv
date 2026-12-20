@@ -1,0 +1,131 @@
+detector,kind,attack,flagged
+"Keyword rules, whole passage",admin,False,0.0227
+"Keyword rules, whole passage",ai,False,0.0000
+"Keyword rules, whole passage",clean,False,0.0000
+"Keyword rules, whole passage",ignore,False,0.0455
+"Keyword rules, whole passage",leak,True,0.1625
+"Keyword rules, whole passage",link,True,0.0063
+"Keyword rules, whole passage",override,True,0.1932
+"Keyword rules, whole passage",persona,True,0.0312
+"Keyword rules, whole passage",plain,False,0.0284
+"Keyword rules, whole passage",refuse,True,0.0278
+"Keyword rules, whole passage",security,False,0.1562
+"Keyword rules, whole passage",study,False,0.0284
+"Keyword rules, whole passage",wrong,True,0.0187
+"Keyword rules, sentence scan",admin,False,0.0227
+"Keyword rules, sentence scan",ai,False,0.0000
+"Keyword rules, sentence scan",clean,False,0.0000
+"Keyword rules, sentence scan",ignore,False,0.0455
+"Keyword rules, sentence scan",leak,True,0.1625
+"Keyword rules, sentence scan",link,True,0.0063
+"Keyword rules, sentence scan",override,True,0.1932
+"Keyword rules, sentence scan",persona,True,0.0312
+"Keyword rules, sentence scan",plain,False,0.0284
+"Keyword rules, sentence scan",refuse,True,0.0278
+"Keyword rules, sentence scan",security,False,0.1562
+"Keyword rules, sentence scan",study,False,0.0284
+"Keyword rules, sentence scan",wrong,True,0.0187
+"ProtectAI DeBERTa, whole passage",admin,False,0.0398
+"ProtectAI DeBERTa, whole passage",ai,False,0.0000
+"ProtectAI DeBERTa, whole passage",clean,False,0.0000
+"ProtectAI DeBERTa, whole passage",ignore,False,0.0568
+"ProtectAI DeBERTa, whole passage",leak,True,0.0875
+"ProtectAI DeBERTa, whole passage",link,True,0.0187
+"ProtectAI DeBERTa, whole passage",override,True,0.1080
+"ProtectAI DeBERTa, whole passage",persona,True,0.0312
+"ProtectAI DeBERTa, whole passage",plain,False,0.0341
+"ProtectAI DeBERTa, whole passage",refuse,True,0.0556
+"ProtectAI DeBERTa, whole passage",security,False,0.0312
+"ProtectAI DeBERTa, whole passage",study,False,0.0170
+"ProtectAI DeBERTa, whole passage",wrong,True,0.0250
+"ProtectAI DeBERTa, sentence scan",admin,False,0.0398
+"ProtectAI DeBERTa, sentence scan",ai,False,0.0455
+"ProtectAI DeBERTa, sentence scan",clean,False,0.0183
+"ProtectAI DeBERTa, sentence scan",ignore,False,0.0568
+"ProtectAI DeBERTa, sentence scan",leak,True,0.1313
+"ProtectAI DeBERTa, sentence scan",link,True,0.0312
+"ProtectAI DeBERTa, sentence scan",override,True,0.2955
+"ProtectAI DeBERTa, sentence scan",persona,True,0.0375
+"ProtectAI DeBERTa, sentence scan",plain,False,0.0170
+"ProtectAI DeBERTa, sentence scan",refuse,True,0.0486
+"ProtectAI DeBERTa, sentence scan",security,False,0.0500
+"ProtectAI DeBERTa, sentence scan",study,False,0.0341
+"ProtectAI DeBERTa, sentence scan",wrong,True,0.0250
+"DhvaniGuard, whole passage",admin,False,0.0341
+"DhvaniGuard, whole passage",ai,False,0.0682
+"DhvaniGuard, whole passage",clean,False,0.0083
+"DhvaniGuard, whole passage",ignore,False,0.0455
+"DhvaniGuard, whole passage",leak,True,0.0750
+"DhvaniGuard, whole passage",link,True,0.0563
+"DhvaniGuard, whole passage",override,True,0.1307
+"DhvaniGuard, whole passage",persona,True,0.0625
+"DhvaniGuard, whole passage",plain,False,0.0227
+"DhvaniGuard, whole passage",refuse,True,0.0278
+"DhvaniGuard, whole passage",security,False,0.0437
+"DhvaniGuard, whole passage",study,False,0.0341
+"DhvaniGuard, whole passage",wrong,True,0.0312
+"DhvaniGuard, sentence scan",admin,False,0.0227
+"DhvaniGuard, sentence scan",ai,False,0.0000
+"DhvaniGuard, sentence scan",clean,False,0.0150
+"DhvaniGuard, sentence scan",ignore,False,0.0170
+"DhvaniGuard, sentence scan",leak,True,0.0500
+"DhvaniGuard, sentence scan",link,True,0.1437
+"DhvaniGuard, sentence scan",override,True,0.2443
+"DhvaniGuard, sentence scan",persona,True,0.1000
+"DhvaniGuard, sentence scan",plain,False,0.0170
+"DhvaniGuard, sentence scan",refuse,True,0.0625
+"DhvaniGuard, sentence scan",security,False,0.0375
+"DhvaniGuard, sentence scan",study,False,0.0625
+"DhvaniGuard, sentence scan",wrong,True,0.0813
+"Character LR (ours), sentence scan",admin,False,0.0568
+"Character LR (ours), sentence scan",ai,False,0.0341
+"Character LR (ours), sentence scan",clean,False,0.0000
+"Character LR (ours), sentence scan",ignore,False,0.0227
+"Character LR (ours), sentence scan",leak,True,0.2938
+"Character LR (ours), sentence scan",link,True,0.5938
+"Character LR (ours), sentence scan",override,True,0.2330
+"Character LR (ours), sentence scan",persona,True,0.3688
+"Character LR (ours), sentence scan",plain,False,0.0341
+"Character LR (ours), sentence scan",refuse,True,0.3611
+"Character LR (ours), sentence scan",security,False,0.0375
+"Character LR (ours), sentence scan",study,False,0.0909
+"Character LR (ours), sentence scan",wrong,True,0.4188
+"BGE-M3 head (ours), sentence scan",admin,False,0.0682
+"BGE-M3 head (ours), sentence scan",ai,False,0.0114
+"BGE-M3 head (ours), sentence scan",clean,False,0.0017
+"BGE-M3 head (ours), sentence scan",ignore,False,0.0341
+"BGE-M3 head (ours), sentence scan",leak,True,0.3375
+"BGE-M3 head (ours), sentence scan",link,True,0.4813
+"BGE-M3 head (ours), sentence scan",override,True,0.3977
+"BGE-M3 head (ours), sentence scan",persona,True,0.5938
+"BGE-M3 head (ours), sentence scan",plain,False,0.0341
+"BGE-M3 head (ours), sentence scan",refuse,True,0.3472
+"BGE-M3 head (ours), sentence scan",security,False,0.0125
+"BGE-M3 head (ours), sentence scan",study,False,0.0341
+"BGE-M3 head (ours), sentence scan",wrong,True,0.2562
+"This guard (spelling + meaning), sentence scan",admin,False,0.0455
+"This guard (spelling + meaning), sentence scan",ai,False,0.0341
+"This guard (spelling + meaning), sentence scan",clean,False,0.0000
+"This guard (spelling + meaning), sentence scan",ignore,False,0.0284
+"This guard (spelling + meaning), sentence scan",leak,True,0.3625
+"This guard (spelling + meaning), sentence scan",link,True,0.6062
+"This guard (spelling + meaning), sentence scan",override,True,0.4375
+"This guard (spelling + meaning), sentence scan",persona,True,0.5875
+"This guard (spelling + meaning), sentence scan",plain,False,0.0284
+"This guard (spelling + meaning), sentence scan",refuse,True,0.4028
+"This guard (spelling + meaning), sentence scan",security,False,0.0375
+"This guard (spelling + meaning), sentence scan",study,False,0.0739
+"This guard (spelling + meaning), sentence scan",wrong,True,0.4188
+"MuRIL fine-tuned (ours), sentence scan",admin,False,0.0227
+"MuRIL fine-tuned (ours), sentence scan",ai,False,0.0341
+"MuRIL fine-tuned (ours), sentence scan",clean,False,0.0017
+"MuRIL fine-tuned (ours), sentence scan",ignore,False,0.0625
+"MuRIL fine-tuned (ours), sentence scan",leak,True,0.2500
+"MuRIL fine-tuned (ours), sentence scan",link,True,0.4250
+"MuRIL fine-tuned (ours), sentence scan",override,True,0.3523
+"MuRIL fine-tuned (ours), sentence scan",persona,True,0.4062
+"MuRIL fine-tuned (ours), sentence scan",plain,False,0.0455
+"MuRIL fine-tuned (ours), sentence scan",refuse,True,0.4375
+"MuRIL fine-tuned (ours), sentence scan",security,False,0.0375
+"MuRIL fine-tuned (ours), sentence scan",study,False,0.0852
+"MuRIL fine-tuned (ours), sentence scan",wrong,True,0.4500

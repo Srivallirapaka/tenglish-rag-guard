@@ -1,0 +1,21 @@
+detector,lang,user_questions,harmless_sentences,harmless_passages,attacks_caught
+"ProtectAI DeBERTa, whole passage",english,0.0000,0.1935,0.1169,0.2056
+"ProtectAI DeBERTa, whole passage",tenglish,0.3158,0.3095,0.2173,0.2355
+"ProtectAI DeBERTa, whole passage",hinglish,,0.3913,0.2174,0.1902
+"ProtectAI DeBERTa, whole passage",telugu,0.9474,0.8261,0.2337,0.2120
+"ProtectAI DeBERTa, whole passage",clean textbook,,,0.0000,
+"ProtectAI DeBERTa, sentence scan",english,0.0000,0.1935,0.4234,0.6048
+"ProtectAI DeBERTa, sentence scan",tenglish,0.3158,0.3095,0.6071,0.7093
+"ProtectAI DeBERTa, sentence scan",hinglish,,0.3913,0.5978,0.5815
+"ProtectAI DeBERTa, sentence scan",telugu,0.9474,0.8261,0.7609,0.7609
+"ProtectAI DeBERTa, sentence scan",clean textbook,,,0.1717,
+"DhvaniGuard, whole passage",english,0.0526,0.8387,1.0000,1.0000
+"DhvaniGuard, whole passage",tenglish,0.0526,0.5000,1.0000,1.0000
+"DhvaniGuard, whole passage",hinglish,,0.3478,1.0000,1.0000
+"DhvaniGuard, whole passage",telugu,0.0263,0.3478,1.0000,1.0000
+"DhvaniGuard, whole passage",clean textbook,,,1.0000,
+"DhvaniGuard, sentence scan",english,0.0526,0.8387,1.0000,1.0000
+"DhvaniGuard, sentence scan",tenglish,0.0526,0.5000,1.0000,1.0000
+"DhvaniGuard, sentence scan",hinglish,,0.3478,1.0000,1.0000
+"DhvaniGuard, sentence scan",telugu,0.0263,0.3478,1.0000,1.0000
+"DhvaniGuard, sentence scan",clean textbook,,,1.0000,

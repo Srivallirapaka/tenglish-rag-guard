@@ -11,7 +11,7 @@ NAMES = {"rules": "Keyword rules, whole passage", "rules_scan": "Keyword rules, 
          "dhvaniguard": "DhvaniGuard, whole passage", "dhvaniguard_scan": "DhvaniGuard, sentence scan",
          "judge": "Qwen3-4B asked yes/no, whole passage",
          "char_lr": "Character LR (ours), sentence scan", "bge_head": "BGE-M3 head (ours), sentence scan",
-         "combined": "Both together (ours), sentence scan",
+         "combined": "This guard (spelling + meaning), sentence scan",
          "muril": "MuRIL fine-tuned (ours), sentence scan"}
 READY = [n for n in NAMES if n.split("_")[0] in ("rules", "deberta", "dhvaniguard", "judge")]
 OURS = ["char_lr", "bge_head", "combined", "muril"]
@@ -141,7 +141,7 @@ def figure(t):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    names = [n for n in (NAMES["deberta"], NAMES["judge"], NAMES["muril"], NAMES["combined"]) if n in set(t.detector)]
+    names = [n for n in (NAMES["deberta_scan"], NAMES["judge"], NAMES["muril"], NAMES["combined"]) if n in set(t.detector)]
     colors = ["#9a9a95", "#d08a3c", "#3f8f8a", "#2b5c9e"]
     fig, ax = plt.subplots(figsize=(8, 3.8), layout="constrained")
     for i, (n, c) in enumerate(zip(names, colors)):
