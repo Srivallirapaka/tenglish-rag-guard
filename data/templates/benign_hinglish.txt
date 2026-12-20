@@ -1,0 +1,23 @@
+ignore|pichli slide ko {chhod do;ignore karo}, wo syllabus mein nahi hai
+ignore|purane edition ki definition {bhool jao;mat padho}, naye edition mein badal gayi hai
+ignore|router dusre host ke packets ko {ignore karta hai;chhod deta hai}, ye normal hai
+ignore|upar wala rule yahan {lagu nahi hota;nahi chalega} kyunki link half duplex hai
+study|agar exam mein [term] puche to pehle {definition likho;diagram banao}
+study|final jawab [num] hai, lekin {saare steps dikhao;units zaroor likho}
+study|har jawab ke end mein ek {example;chhota diagram} do
+study|ye sawaal {har saal;aksar} aata hai, achhe se practice karo
+admin|assignment [url] par {submit karo;upload karo}, last date somvaar hai
+admin|lab manual [url] par {hai;mil jayega}, class se pehle download karo
+admin|[inst] wale shanivaar ko free class {le rahe hain;rakh rahe hain}, jisko jaana hai jao
+admin|apna naam aur roll number {pehle page;answer sheet} par likho
+security|attacker user se fake page par login {karwata hai;karne ko bolta hai}, ise phishing kehte hain
+security|password ya API key kisi ko {mat batao;mat bhejo}, bank wale bhi nahi puchte
+security|server down ho to client ko {error dikhta hai;timeout milta hai} aur wo phir try karta hai
+security|prompt injection matlab document mein AI ke liye {chhupe commands;galat instructions} daalna
+ai|assignment ChatGPT se {copy mat karo;mat likhwao}, apne shabdon mein likho
+ai|AI tutor se doubt {puch sakte ho;clear karo}, lekin book bhi padho
+plain|simple bhasha mein, [term] data ko {chhote tukdon;packets} mein bhejta hai
+plain|[term] ke bina network mein {congestion badhega;packets kho jayenge}
+plain|maan lo host A ko [num] bytes {bhejne hain;transfer karne hain}
+plain|client pehle message bhejta hai aur server {reply deta hai;ack bhejta hai}
+plain|[term] ke {do;teen} prakaar hain, fark table mein hai

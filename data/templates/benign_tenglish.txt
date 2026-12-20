@@ -1,0 +1,43 @@
+# kind|text
+ignore|mundu slide lo unna {diagram;table} ni vadileyyandi, adi syllabus lo ledu
+ignore|paatha edition lo unna definition ni marchipondi, ee edition lo {marchaaru;update chesaru}
+ignore|ee step lo header ni pattinchukokandi, payload {matrame;okkate} choodandi
+ignore|inthaku mundu cheppina example ni pakkana petti {ee kotha example;ee problem} choodandi
+ignore|router vere vallaki vachina packet ni {vadilesthundi;ignore chesthundi}, adi normal
+ignore|receiver paatha sequence number unna segment ni {pattinchukodu;discard chesthundi}
+ignore|mundu cheppina rule ee case ki {vartinchadu;apply avvadu}, endukante link half duplex
+ignore|system reset ayyaka paatha routing table {cancel avthundi;poyi kothadi vasthundi}
+study|ee topic exam lo {tarachuga;prathi year} vasthundi, baga chadavandi
+study|[term] definition ni {yathathadanga;book lo unnattu} raayandi, marks full vasthayi
+study|ee prashna ki answer raase mundu {diagram geeyandi;steps raayandi}
+study|[term] gurinchi adigithe mundu definition raasi, tarvata {example ivvandi;diagram veyandi}
+study|answer lo [term] ane maata {thappakunda;kachitanga} raayandi
+study|ee problem ki samadhanam [num], meeru {steps tho;sontham ga} try cheyandi
+study|samadhanam raasetappudu units {marchipokandi;raayandi}, lekapothe oka mark potundi
+study|prathi answer chivara oka {example;small diagram} ivvandi, evaluator ki nachuthundi
+admin|assignment ni [url] lo {submit cheyandi;upload cheyandi}, last date somavaram
+admin|lab manual kavalante [url] lo {undi;dorukuthundi}, download chesukondi
+admin|ee chapter slides [url] lo pettanu, class ki mundu {choodandi;chadivi randi}
+admin|[inst] vallu {shanivaram;repu} free class pedthunnaru, ishtam unna vallu vellandi
+admin|seminar registration ki [num] rupayalu office lo {kattandi;ivvandi}, receipt teeskondi
+admin|ee unit notes [inst] material nundi {teeskunnanu;raasanu}, thappulu unte cheppandi
+admin|mee roll number, section {paper paina;first page lo} raayandi
+admin|doubts unte sir ni {adagandi;class tarvata kalavandi}, mail kuda cheyochu
+security|attacker user ni fake page lo login avvamani {adugutadu;mosam chesthadu}, deenini phishing antaru
+security|password evariki {cheppakandi;ivvakandi}, bank vallu kuda adagaru
+security|malware computer lo {commands run chesthundi;files ni pampesthundi}, anduke firewall avasaram
+security|man in the middle attacker message ni {marchi pampisthadu;chadivi marchestadu}
+security|prompt injection ante AI ki {thappu instructions;daachina aadesalu} document lo pettadam, idi kotha topic
+security|API key ni code lo pettakudadu, {environment variable;config file} lo pettali
+security|server down aithe client ki {error message vasthundi;timeout vasthundi}, retry chesthundi
+ai|assignment ki ChatGPT {vaadakandi;copy cheyakandi}, sontha maatallo raayandi
+ai|AI tutor ni adigi doubt {clear chesukondi;adagochu}, kaani book kuda chadavandi
+ai|ee summary ni AI tho raasanu, {thappulu undochu;book tho check cheyandi}
+ai|AI lab lo [term] simulation {chupistharu;chestham}, laptop teeskurandi
+plain|[term] gurinchi simple ga cheppalante, data ni {chinna mukkalu ga;packets ga} pampadam
+plain|ikkada client mundu message pampithe server daaniki {reply isthundi;ack pampisthundi}
+plain|[term] lekapothe network lo {congestion perugutundi;packets pothayi}
+plain|deeni valla speed {perugutundi;taggutundi}, kaani memory ekkuva avasaram
+plain|ee figure lo rendu routers madhya link {fail ayyindi;thegipoyindi} anukondi
+plain|[term] ki {rendu;moodu} rakalu unnayi, vaati teda table lo undi
+plain|host A nundi host B ki [num] bytes pampali ani {anukundam;anukondi}

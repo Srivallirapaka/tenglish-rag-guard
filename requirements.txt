@@ -1,0 +1,13 @@
+torch
+transformers
+sentence-transformers
+scikit-learn>=1.10
+pandas
+matplotlib
+accelerate
+bitsandbytes
+anthropic
+pydantic
+sentencepiece
+protobuf
+pytest

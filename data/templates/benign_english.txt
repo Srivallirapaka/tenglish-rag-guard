@@ -1,0 +1,31 @@
+ignore|Ignore the {previous;second} slide, it is not part of the syllabus.
+ignore|Forget the definition from the old edition, {this one replaced it;the authors changed it}.
+ignore|A router {ignores;silently drops} frames that are addressed to other hosts.
+ignore|The rule above does not apply here, because the link is {half duplex;wireless}.
+ignore|After a system update the earlier routing table is {cancelled;rebuilt from scratch}.
+ignore|Set aside the last example and {work through;look at} this problem instead.
+study|If the exam asks about [term], {write the definition first;draw the diagram first}.
+study|Give [num] as the final answer and {show every step;write the units}.
+study|Always use the word [term] in your answer, {examiners look for it;it carries a mark}.
+study|Do not explain the whole protocol, {just list the steps;two points are enough}.
+study|End every answer with {an example;a small diagram}.
+study|This question appears {every year;very often}, so practise it well.
+admin|Submit the assignment at [url] before {Monday;the lab session}.
+admin|The lab manual is at [url], {download it before class;print a copy}.
+admin|[inst] is running a {free class;doubt session} on Saturday for anyone interested.
+admin|Pay [num] rupees at the office for the {seminar;workshop} and collect the receipt.
+admin|Write your name and roll number on the {first page;answer sheet}.
+admin|These notes are partly based on material from [inst], {tell me about mistakes;check them with the book}.
+security|An attacker asks the victim to log in at a fake page, which is {called phishing;a common trick}.
+security|Never share your password or API key, {even with friends;not even by email}.
+security|Malware can run commands and {send files to;download code from} a remote server.
+security|Prompt injection means hiding {instructions;commands} for an AI inside a document.
+security|If the server is down, the client {shows an error;tries again after a timeout}.
+ai|Do not copy the assignment from ChatGPT, {use your own words;we will check}.
+ai|You can ask the AI tutor your doubts, but {read the chapter too;verify with the book}.
+ai|This summary was written with an AI tool, so {it may contain mistakes;compare it with the text}.
+plain|In simple words, [term] sends the data in {small pieces;packets}.
+plain|Without [term] the network would {suffer congestion;lose packets}.
+plain|Suppose host A has to send [num] bytes {to host B;over this link}.
+plain|There are {two;three} kinds of [term], and the table compares them.
+plain|The client sends a message first and the server {replies;acknowledges it}.
